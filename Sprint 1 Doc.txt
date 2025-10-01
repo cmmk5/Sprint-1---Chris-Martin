@@ -1,0 +1,1 @@
+Some tweaks had to be made for the LLM responses like changing some of the Acceptance Criteria, but other than that it was pretty spot on with the responses. Like the mode effect rules wasn't very valid with what I was trying to do so I altered it. 
